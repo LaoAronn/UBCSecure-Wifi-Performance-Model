@@ -1,0 +1,17 @@
+   ,isWeekend,download_speed(Mbps)
+ICCS,0,132.2
+ICCS,0,167.1
+ICCS,1,186.6
+ICCS,1,182.4
+Fountain,0,1.35
+Fountain,0,30.3
+Fountain,1,119.7
+Fountain,1,118.6
+Bus Loop,0,100.7
+Bus Loop,0,105.9
+Bus Loop,1,175.2
+Bus Loop,1,178.2
+Hospital,0,62
+Hospital,0,52.7
+Hospital,1,61.3
+Hospital,1,57.6
